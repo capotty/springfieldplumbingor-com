@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://springfieldplumbingor.com/sitemap.xml
